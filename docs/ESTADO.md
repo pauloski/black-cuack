@@ -10,6 +10,7 @@ Sitio estático independiente de la app (no toca `demo.blackquack.cl`). Estétic
 - **Deploy:** `./scripts/deploy_landing.sh` (proyecto Pages `blackquack-landing`; genera `version.json` desde `pubspec.yaml`).
 - **Lighthouse móvil:** rendimiento **99**, accesibilidad **96**.
 - **Pendiente del usuario:** DNS de `build.blackquack.cl`; reemplazar imágenes provisorias y `VIDEO_ID` (lista en `landing/README.md`); confirmar `contacto@blackquack.cl`; quitar `noindex` al publicar.
+- **Revisar (consistencia de mensaje):** en la tabla de diferenciación (05) las columnas "Apps individuales" y "Plataformas creativas" marcan **✓ en "Escala sin sumar personas"**, mientras que el relato del modelo de negocio (06) posiciona a BlackQuack como *lo que* escala en el aula. Es defendible (ellas escalan como software, pero no entran a la sala), pero conviene afinar el texto para que ambas secciones no se pisen. (Anotado 2026-12-13.)
 
 ## Versionado (regla, desde v0.1.0)
 
