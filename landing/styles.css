@@ -1029,6 +1029,12 @@ table.cmp { border-collapse: collapse; width: 100%; min-width: 620px; font-size:
   box-shadow: var(--shadow-sm);
 }
 
+/* Imagen del dispositivo sin caja (más limpia) */
+.device-bare {
+  display: grid;
+  place-items: center;
+}
+
 /* Estilo listo para cuando subas tu imagen PNG transparente */
 .device-png {
   max-height: 500px;
