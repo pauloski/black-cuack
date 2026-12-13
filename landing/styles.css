@@ -1754,3 +1754,14 @@ table.cmp { border-collapse: collapse; width: 100%; min-width: 620px; font-size:
 .market-size .card { display: flex; flex-direction: column; }
 .ms-tag { align-self: flex-start; font-size: .7rem; font-weight: 800; letter-spacing: .08em; padding: 4px 10px; border-radius: 999px; background: var(--navy); color: #fff; margin-bottom: 12px; }
 .ms-num { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; color: var(--ink); margin-bottom: 6px; }
+
+/* 03 · Funcionalidades — ayuda contextual (ⓘ) por fila, reusa .th-tip/.th-pop */
+.fm-name { position: relative; }
+.fm-tip { margin-left: 2px; }
+/* El pop absoluto (desktop) necesita escapar del recorte de .fm-table; las esquinas
+   se preservan redondeando las filas extremas. En móvil el pop es fijo (regla .th-pop). */
+@media (min-width: 900px) {
+  .fm-table { overflow: visible; }
+  .fm-row:first-child { border-top-left-radius: 24px; border-top-right-radius: 24px; }
+  .fm-row:last-child { border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; }
+}
