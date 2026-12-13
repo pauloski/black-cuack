@@ -89,12 +89,13 @@
               <div>
                 <div class="dim-head">
                   <span class="dim-num">01 · Atención</span>
-                  <span class="stat-pill">PISA 2025</span>
+                  <span class="stat-pill">PISA 2025 · OCDE</span>
                 </div>
-                <div class="big">+4,8 pp</div>
-                <div class="sub-metric">6,6% <span class="arrow">→</span> 11,4%</div>
+                <div class="big">Casi se duplicaron</div>
+                <div class="sub-metric">6,6% <span class="arrow">→</span> 11,4% de lectores apresurados (2018–2025)</div>
               </div>
-              <p>Aumenta la proporción de lectores apresurados que responden rápido, pero con menor precisión, entre 2018 y 2025.</p>
+              <p>Responden rápido y con menos precisión.</p>
+              <p class="stat-src">Fuente: PISA 2025 · promedio OCDE</p>
             </div>
 
             <!-- Dimensión 02: Consumo -->
@@ -102,12 +103,13 @@
               <div>
                 <div class="dim-head">
                   <span class="dim-num">02 · Consumo</span>
-                  <span class="stat-pill purple">8–12 años</span>
+                  <span class="stat-pill purple">Niños en Chile</span>
                 </div>
-                <div class="big">+4,5 h</div>
-                <div class="sub-metric">Tiempo diario frente a pantallas</div>
+                <div class="big">5 a 6 h</div>
+                <div class="sub-metric">de pantalla al día (niños de 8 a 12 años)</div>
               </div>
-              <p>Horas destinadas al entretenimiento digital, donde predomina el consumo pasivo por sobre la creación.</p>
+              <p>La mayor parte es consumo, no creación.</p>
+              <p class="stat-src">Fuente: Sociedad Chilena de Pediatría</p>
             </div>
 
             <!-- Dimensión 03: Contexto educativo -->
@@ -117,13 +119,14 @@
                   <span class="dim-num">03 · Contexto educativo</span>
                   <span class="stat-pill dark">Chile · Ley 21.801</span>
                 </div>
-                <h3>La tecnología necesita un nuevo lugar en el aula.</h3>
+                <h3>Una oportunidad para la tecnología escolar.</h3>
               </div>
-              <p>La regulación del uso de celulares personales plantea un nuevo desafío para los colegios: ¿cómo integrar la tecnología al aprendizaje sin depender de los dispositivos de cada estudiante?
-
-Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles y gestionables, como laboratorios móviles basados en tablets institucionales. Pero no basta con disponer de equipos: también se necesitan herramientas diseñadas para crear, aprender y colaborar en grupo.</p>
+              <p>Desde 2026, la Ley 21.801 restringe los celulares personales en el aula. Los equipos del colegio necesitan un uso pedagógico.</p>
+              <p class="stat-src">Fuente: Ley 21.801 · «Modo Aula»</p>
             </div>
           </div>
+
+          <p class="problem-pisa-note">En pensamiento creativo (PISA 2022), Chile está bajo el promedio OCDE, sobre todo en evaluar y mejorar ideas.</p>
         </div>
       </div>
     </section>
@@ -239,7 +242,8 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
         <div class="reveal">
           <span class="kicker">03 · Tecnología e innovación</span>
           <h2 id="h-tec-title">Una capa de aula que no existe en el mercado</h2>
-          <p class="lead">La cámara y el editor existen en muchas apps. Nosotros construimos lo que falta para que funcionen con 30 niños, en cinco componentes propios.</p>
+          <p class="lead">La cámara y el editor existen en muchas apps. Nosotros construimos lo que falta para que funcionen con 30 niños, en cinco componentes propios. App en Flutter, local-first: captura, edición y exportación en el dispositivo, sin internet; a la nube de Cloudflare (Workers, D1 y R2) solo viajan paquetes livianos.</p>
+          <p class="tech-trl"><strong>TRL actual: 4</strong> · prototipo funcional validado en laboratorio.</p>
         </div>
 
         <!-- Split: Izquierda tarjetas que se solapan / Derecha dispositivo mobile fijo (sticky) -->
@@ -275,17 +279,7 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
           <!-- Contenedor Sticky para tu futuro PNG del dispositivo móvil -->
           <aside class="device-sticky-col" aria-label="Vista previa de la aplicación móvil">
             <div class="device-stage">
-              <!-- Cuando tengas tu PNG transparente, descomenta esta línea y borra el div .device-placeholder -->
-              <!-- <img class="device-png" src="assets/app-mobile-mockup.png" alt="Captura de la app BlackQuack en dispositivo móvil"> -->
-
-              <div class="device-placeholder">
-                <div class="device-notch"></div>
-                <div class="device-screen-hint">
-                  <span class="badge-slot">Espacio Mockup PNG</span>
-                  <strong>Vista App Mobile</strong>
-                  <p>Reemplaza este bloque por tu imagen <code>.png</code> transparente (sugerido: 750 × 1500 px).</p>
-                </div>
-              </div>
+              <img class="device-png" src="assets/tablet001.png" alt="Prototipo de BlackQuack Studio funcionando en una tablet del colegio" width="864" height="574" loading="lazy">
             </div>
           </aside>
         </div>
@@ -348,13 +342,25 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
     <!-- ============ VIDEO DEMO ============ -->
     <section class="section section-tint" id="video" aria-labelledby="h-video">
       <div class="wrap reveal" style="text-align:center">
-        <span class="kicker">Video demo</span>
+        <span class="kicker">Video</span>
         <h2 id="h-video" style="margin-left:auto;margin-right:auto">Míralo en movimiento</h2>
       </div>
       <div class="wrap-wide">
-        <div class="video-frame" id="video-player" data-video-id="VIDEO_ID">
-          <img src="assets/banner-taller.jpg" alt="Vista previa del video del prototipo" width="1800" height="1012" loading="lazy">
-          <button class="video-play" type="button" aria-label="Reproducir video"><span><i class="ph-fill ph-play"></i></span></button>
+        <div class="video-embeds reveal">
+          <figure class="video-item">
+            <div class="video-frame" id="video-pitch" data-video-id="qKj9ZZeY5rE">
+              <img src="https://i.ytimg.com/vi/qKj9ZZeY5rE/hqdefault.jpg" alt="Vista previa del pitch de BlackQuack Studio" width="1280" height="720" loading="lazy">
+              <button class="video-play" type="button" aria-label="Reproducir pitch (90 segundos)"><span><i class="ph-fill ph-play"></i></span></button>
+            </div>
+            <figcaption>Pitch · 90 s</figcaption>
+          </figure>
+          <figure class="video-item">
+            <div class="video-frame" id="video-mvp" data-video-id="_t5cXIhyEec">
+              <img src="https://i.ytimg.com/vi/_t5cXIhyEec/hqdefault.jpg" alt="Vista previa del prototipo (MVP) de BlackQuack Studio" width="1280" height="720" loading="lazy">
+              <button class="video-play" type="button" aria-label="Reproducir video del prototipo (120 segundos)"><span><i class="ph-fill ph-play"></i></span></button>
+            </div>
+            <figcaption>Prototipo (MVP) · 120 s</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -380,7 +386,7 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
                   <span class="tl-badge">Validación en aula</span>
                 </div>
                 <h3>Laboratorio vivo en Colegio Montessori Yerpún</h3>
-                <p>32 sesiones semanales con 15 niños de 8 a 12 años usando solo 2 celulares. La lista de espera duplicó los cupos y recaudó <strong>$3,0 M</strong>, confirmando disposición real a pagar.</p>
+                <p>32 sesiones con 15 niños de 8 a 12 años usando solo 2 celulares. La lista de espera duplicó los cupos y las familias pagaron <strong>CLP 3,0 M</strong> (≈ USD 3.200) por el taller, confirmando disposición real a pagar.</p>
               </div>
             </article>
 
@@ -393,7 +399,7 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
                   <span class="tl-badge yellow">Estreno público</span>
                 </div>
                 <h3>Presentación oficial en FIDA 2026</h3>
-                <p>Los estudiantes exhibieron sus cortometrajes ante el público y jurado del Festival Internacional de Animación, validando la calidad narrativa y técnica lograda en el aula.</p>
+                <p>Los niños exhibieron sus cortometrajes en FIDA 2026 (Festival Internacional de Diseño y Animación), validando la calidad narrativa y técnica lograda en el aula.</p>
               </div>
             </article>
 
@@ -405,12 +411,12 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
                   <span class="tl-step">Hito 03 · Pipeline comercial</span>
                   <span class="tl-badge green">Demanda activa</span>
                 </div>
-                <h3>3 nuevos colegios interesados en pilotear</h3>
-                <p>Tras conocer los resultados en FIDA, equipos directivos y docentes solicitaron probar el prototipo funcional en sus establecimientos:</p>
+                <h3>3 colegios manifestaron interés</h3>
+                <p>Tras FIDA, 3 colegios manifestaron interés en conocer el proyecto:</p>
                 <div class="tl-schools">
-                  <span>Colegio Winterhill</span>
+                  <span>Winterhill</span>
                   <span>Liceo Bicentenario Viña del Mar</span>
-                  <span>Escuela Básica Arturo Prat</span>
+                  <span>Escuela Arturo Prat</span>
                 </div>
               </div>
             </article>
@@ -421,10 +427,10 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
               <div class="tl-card purple">
                 <div class="tl-meta">
                   <span class="tl-step">Hito 04 · Noviembre 2026</span>
-                  <span class="tl-badge purple">Carta de interés</span>
+                  <span class="tl-badge purple">Carta de recomendación</span>
                 </div>
-                <h3>Alianza con Escuela de Diseño · U. de Valparaíso</h3>
-                <p>Respaldo formal de su dirección para acceder a <strong>laboratorios de stop motion y prototipado</strong>, pruebas de usabilidad con estudiantes de Diseño y espacios de exhibición escolar.</p>
+                <h3>Carta de recomendación · Escuela de Diseño UV</h3>
+                <p>La Escuela de Diseño de la Universidad de Valparaíso respalda el proyecto con una carta de recomendación: acceso a <strong>laboratorios</strong> y pruebas de usabilidad con sus estudiantes.</p>
               </div>
             </article>
 
@@ -469,19 +475,18 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
           </div>
 
           <div class="case-sub-body">
-            <!-- Video de respaldo del caso -->
+            <!-- Registro fotográfico del caso -->
             <div class="case-video-box">
-              <div class="video-frame case-video-frame" id="animakids-player" data-video-id="VIDEO_ID_ANIMAKIDS">
-                <img src="assets/banner-taller.jpg" alt="Video resumen del taller Animakids en sala" width="1800" height="1012" loading="lazy">
-                <button class="video-play" type="button" aria-label="Reproducir video del caso Animakids"><span><i class="ph-fill ph-play"></i></span></button>
-              </div>
+              <figure class="case-photo">
+                <img src="assets/banner-taller.jpg" alt="Taller Animakids en sala: modelado y captura cuadro a cuadro" width="1800" height="1012" loading="lazy">
+              </figure>
               <p class="case-video-caption">Registro del proceso en aula: modelado, captura cuadro a cuadro y trabajo en equipo.</p>
             </div>
 
             <!-- 4 métricas compactas en grilla 2x2 -->
             <div class="case-mini-stats">
               <div class="mini-stat">
-                <div class="big">32 hrs</div>
+                <div class="big">32 sesiones</div>
                 <p>de taller real durante todo el año escolar.</p>
               </div>
               <div class="mini-stat">
@@ -494,9 +499,23 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
               </div>
               <div class="mini-stat hl">
                 <div class="big">$3,0 M</div>
-                <p>recaudados ($25.000/mes × 15 niños × 8 meses).</p>
+                <p>en ventas del taller, pagadas por las familias.</p>
               </div>
             </div>
+          </div>
+        </div>
+
+        <!-- Qué validaremos en BUILD -->
+        <div class="build-kpis reveal" id="h-build">
+          <div class="build-kpis-head">
+            <span class="kicker">Qué validaremos en BUILD</span>
+            <h3>Cuatro metas para los 4 meses del programa</h3>
+          </div>
+          <div class="build-kpis-grid">
+            <div class="kpi"><div class="kpi-ic"><i class="ph-duotone ph-rocket-launch"></i></div><p>MVP en prueba cerrada de Google Play <strong>(TRL 4 → TRL 6)</strong>.</p></div>
+            <div class="kpi"><div class="kpi-ic"><i class="ph-duotone ph-chats-circle"></i></div><p><strong>5+ entrevistas</strong> a docentes y talleristas.</p></div>
+            <div class="kpi"><div class="kpi-ic"><i class="ph-duotone ph-chalkboard-teacher"></i></div><p><strong>1 curso piloto</strong> con la unidad de 8 sesiones.</p></div>
+            <div class="kpi"><div class="kpi-ic"><i class="ph-duotone ph-film-reel"></i></div><p><strong>10+ proyectos</strong> exportados por estudiantes.</p></div>
           </div>
         </div>
       </div>
@@ -507,18 +526,31 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
       <div class="wrap reveal">
         <span class="kicker">05 · Diferenciación</span>
         <h2 id="h-dif">Talleres que no escalan y apps que no entran a la sala</h2>
-        <div class="table-wrap">
-          <table class="cmp">
-            <tr><th scope="col"></th><th scope="col">Talleres / robótica</th><th scope="col">Stop Motion Studio</th><th scope="col" class="us">BlackQuack</th></tr>
-            <tr><th scope="row">Escala sin sumar personas</th><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="ok"><i class="ph-bold ph-check ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Sala por QR y tablets fijadas</th><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Grupos con registro de quién hizo qué</th><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Panel docente y reporte UTP</th><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Metodología con currículum chileno</th><td>Parcial</td><td>En inglés</td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Código escolar: sigue fuera de clase</th><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
-            <tr><th scope="row">Venta a colegios y soporte en español</th><td class="ok"><i class="ph-bold ph-check ic-table"></i></td><td class="no"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok"><i class="ph-bold ph-check ic-table"></i></td></tr>
+        <p class="lead">Comparamos BlackQuack con las categorías que hoy usan los colegios para crear animación.</p>
+        <div class="table-wrap cmp-dif-wrap">
+          <table class="cmp cmp-dif">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">Stop Motion Studio<small>referencia</small></th>
+                <th scope="col">Apps individuales<small>HUE, iMotion</small></th>
+                <th scope="col">Plataformas creativas<small>Seesaw, Canva Edu</small></th>
+                <th scope="col">Talleres presenciales</th>
+                <th scope="col" class="us">BlackQuack</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span class="th-label">Escala sin sumar personas</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Una misma licencia cubre toda la sala: creces en número de estudiantes sin contratar más talleristas ni monitores.</span></button></th><td class="ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td><td class="ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td><td class="ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Sala por QR y tablets fijadas (kiosco)</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Los estudiantes entran escaneando un QR y la tablet queda fijada en modo kiosco, sin acceso a otras apps ni a internet.</span></button></th><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Grupos con registro de quién hizo qué</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Cada equipo trabaja en su espacio y queda registro del aporte de cada estudiante, para evaluar el trabajo real.</span></button></th><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="part" aria-label="Parcial">Parcial</td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Panel docente y reporte UTP</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">El docente ve el avance de cada grupo en tiempo real y descarga reportes listos para presentar a UTP.</span></button></th><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="part" aria-label="Parcial">Parcial</td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Metodología con currículum chileno</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Secuencias y rúbricas alineadas a los Objetivos de Aprendizaje del currículum nacional, en español.</span></button></th><td class="no" aria-label="No">En inglés</td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="part" aria-label="Parcial">Parcial</td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Código escolar: sigue fuera de clase</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Con su código personal, el estudiante sigue animando desde casa, sin correo ni cuenta, y el avance queda en el panel docente.</span></button></th><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="part" aria-label="Parcial">Parcial</td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+              <tr><th scope="row"><span class="th-label">Venta a colegios y soporte en español</span><button type="button" class="th-tip" aria-label="Más información"><i class="ph-bold ph-info" aria-hidden="true"></i><span class="th-pop" role="tooltip">Facturamos directamente a colegios y damos implementación y soporte en español, en horario local.</span></button></th><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="no" aria-label="No"><i class="ph-bold ph-x ic-table"></i></td><td class="part" aria-label="Parcial">Parcial</td><td class="ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td><td class="us ok" aria-label="Sí"><i class="ph-bold ph-check ic-table"></i></td></tr>
+            </tbody>
           </table>
         </div>
+        <p class="cmp-legend"><span class="ok"><i class="ph-bold ph-check"></i> Sí</span> <span class="no"><i class="ph-bold ph-x"></i> No</span> <span class="part">Parcial</span></p>
       </div>
     </section>
 
@@ -527,24 +559,31 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
       <div class="wrap reveal">
         <span class="kicker">06 · Modelo de negocio</span>
         <h2 id="h-neg">Paga el colegio. Los niños crean gratis.</h2>
-        <p class="lead">SaaS B2B con licencia anual por colegio, sin hardware ni instalación. Docentes y estudiantes no pagan.</p>
-        <div class="plans">
-          <div class="plan"><span class="plan-badge">Gratis</span><h3>Personal</h3><div class="price">$0 <small>para siempre</small></div><ul><li>Captura y línea de tiempo</li><li>Versiones en el dispositivo</li><li>Exporta 720p con marca de agua</li><li>Puerta de entrada para familias</li></ul></div>
-          <div class="plan free"><span class="plan-badge">Gratis con licencia</span><h3>Código escolar</h3><div class="price">$0 <small>incluido en el colegio</small></div><ul><li>Sigue animando fuera de clase</li><li>Cada avance se registra en su proyecto</li><li>El docente lo ve en su panel</li><li>Sin correo ni datos personales</li></ul></div>
-          <div class="plan"><span class="plan-badge">Talleres</span><h3>Licencia Taller</h3><div class="price">$290.000 <small>al año</small></div><ul><li>Hasta 60 estudiantes y 2 docentes</li><li>Sala por QR, kiosco y grupos</li><li>Panel docente y códigos escolares</li></ul></div>
-          <div class="plan star"><span class="plan-badge"><i class="ph-fill ph-star ic-badge"></i> Recomendado</span><h3>Licencia Colegio</h3><div class="price">$790.000 <small>al año</small></div><ul><li>Hasta 300 estudiantes, docentes sin límite</li><li>Reporte UTP por objetivos de aprendizaje</li><li>Metodología, implementación y soporte</li></ul></div>
+        <p class="lead">Licencia anual SaaS, sin hardware ni instalación.</p>
+        <div class="plans plans-3">
+          <div class="plan star"><span class="plan-badge"><i class="ph-fill ph-star ic-badge"></i> Recomendado</span><h3>Licencia Colegio</h3><div class="price">$790.000 <small>al año · ≈ USD 850</small></div><ul><li>Hasta 300 estudiantes de 3.° a 6.° básico, docentes sin límite</li><li>Sala por QR, kiosco y grupos</li><li>Panel docente y reporte UTP</li><li>Código escolar: los estudiantes siguen creando en casa, sin correo</li><li>Metodología, implementación y soporte</li></ul></div>
+          <div class="plan"><span class="plan-badge">Talleres</span><h3>Licencia Taller</h3><div class="price">$290.000 <small>al año · ≈ USD 310</small></div><ul><li>Hasta 60 estudiantes y 2 docentes</li><li>Sala por QR, kiosco y grupos</li><li>Panel docente y reporte de avances</li></ul><p class="plan-for">Para talleristas y programas extraescolares. El código escolar para seguir creando en casa es exclusivo de la Licencia Colegio.</p></div>
+          <div class="plan free"><span class="plan-badge">Familias</span><h3>App individual</h3><div class="price">$2.990 <small>/mes · ≈ USD 3</small></div><ul><li>Captura, línea de tiempo y versiones en el dispositivo</li><li>Respaldo en la nube y exportación sin marca de agua</li><li>Para familias y creadores independientes</li></ul></div>
         </div>
-        <p class="fine">Redes y SLEP: cotización por volumen, desde $2.000 por estudiante. Capacitación docente aparte. Plan Personal pago: $2.990 al mes.</p>
+        <p class="plans-note"><i class="ph-fill ph-gift" aria-hidden="true"></i> La <strong>app individual</strong> también tiene un <strong>modo gratuito</strong>: captura y edita en tu dispositivo y exporta en 720p con marca de agua, sin costo.</p>
+        <p class="fine">Redes de colegios y SLEP: cotización por volumen. Capacitación docente aparte. Primeros 5 colegios fundadores: 50% de descuento a cambio de datos de uso.</p>
         <h3 style="margin-top:40px">Proyección (hipótesis, escenario base)</h3>
         <div class="table-wrap">
           <table class="cmp">
             <tr><th scope="col">Horizonte</th><th scope="col">Colegios</th><th scope="col">Ingreso anual</th><th scope="col">Motor</th></tr>
-            <tr><th scope="row"><strong>Año 1</strong></th><td>5</td><td>CLP 2,0 M</td><td>Colegios fundadores en Valparaíso</td></tr>
-            <tr><th scope="row"><strong>Año 2</strong></th><td>30</td><td>CLP 23,7 M</td><td>Redes de colegios y flujo 7.° a 4.° medio</td></tr>
-            <tr><th scope="row"><strong>Año 5</strong></th><td>300</td><td>CLP 237 M</td><td>SLEP, módulos y Latinoamérica</td></tr>
+            <tr><th scope="row"><strong>Año 1</strong></th><td>5</td><td>CLP 2,0 M</td><td>Colegios fundadores en Valparaíso (50% de descuento) + piloto del flujo 7.° a 4.° medio</td></tr>
+            <tr><th scope="row"><strong>Año 2</strong></th><td>30</td><td>CLP 23,7 M</td><td>Redes de colegios y SLEP, precio de lista</td></tr>
+            <tr><th scope="row"><strong>Año 3</strong></th><td>100</td><td>CLP 79 M <small>(≈ USD 85 mil)</small></td><td>Piloto en Perú o Colombia con socio local</td></tr>
           </table>
         </div>
-        <p class="after-note">En el escenario ambicioso, el año 5 llega a <strong>900 colegios y cerca de CLP 990 M</strong> anuales. Margen bruto objetivo sobre 85%. Las cifras se validan en BUILD.</p>
+        <p class="after-note">Hipótesis a validar en BUILD. Margen bruto objetivo sobre 85%.</p>
+
+        <h3 style="margin-top:40px">Tamaño de mercado</h3>
+        <div class="cards3 market-size">
+          <div class="card"><span class="ms-tag">TAM</span><div class="ms-num">11.300 colegios</div><p>Todos los establecimientos escolares de Chile. <strong>≈ USD 9,6 M/año.</strong></p></div>
+          <div class="card"><span class="ms-tag">SAM</span><div class="ms-num">6.300 particulares</div><p>Colegios particulares y subvencionados de compra directa. <strong>≈ USD 5,4 M.</strong></p></div>
+          <div class="card"><span class="ms-tag">SOM</span><div class="ms-num">100 colegios</div><p>Objetivo a 3 años. <strong>≈ USD 85 mil.</strong></p></div>
+        </div>
       </div>
     </section>
 
@@ -570,28 +609,28 @@ Esto abre la necesidad de implementar entornos tecnológicos propios, accesibles
             <figure class="photo"><img src="assets/kb.png" alt="Karen Bravo Villarroel" width="207" height="238" loading="lazy"></figure>
             <div class="body">
               <h3>Karen Bravo Villarroel</h3>
-              <p class="role">Líder del proyecto y CEO</p>
+              <p class="role">CEO y líder del proyecto</p>
               <ul>
-                <li>Dedicación completa; conduce la validación comercial y el piloto.</li>
-                <li>Ingeniera en Marketing (UDP) y MBA en Gestión de Negocios (U. Central).</li>
-                <li>Mentora de la Incubadora Chrysalis PUCV desde 2024.</li>
+                <li>Ingeniera en Marketing (UDP) y MBA (U. Central); +10 años en innovación y educación superior.</li>
+                <li>Coordina innovación con la industria y proyectos Corfo en la PUCV; mentora en Chrysalis PUCV; fundó Alkance Digital (2015–2026).</li>
+                <li>Lidera la venta, el piloto y la gestión del proyecto.</li>
               </ul>
             </div>
           </article>
           <article class="member">
-            <figure class="photo"><img src="assets/team-paulo.svg" alt="Paulo Correa Vargas" width="400" height="400" loading="lazy"></figure>
+            <figure class="photo"><img src="assets/PauloCorrea-02.png" alt="Paulo Correa Vargas" width="400" height="400" loading="lazy"></figure>
             <div class="body">
               <h3>Paulo Correa Vargas</h3>
-              <p class="role">Cofundador, CPO y líder técnico</p>
+              <p class="role">CPO y líder técnico</p>
               <ul>
-                <li>Docente de Animación Digital en la PUCV (2025) y parte del comité que diseñó su currículo.</li>
-                <li>Diseñador gráfico y de interfaces; Magíster en Artes Mediales.</li>
-                <li>Lidera Animakids en el Colegio Montessori Yerpún.</li>
+                <li>15 años como diseñador UX/UI y desarrollador front-end.</li>
+                <li>Magíster en Artes Mediales (U. de Chile); docente de Animación Digital en la PUCV (2025).</li>
+                <li>Creador de Animakids; construyó el prototipo actual.</li>
               </ul>
             </div>
           </article>
         </div>
-        <p class="team-note">Karen y Paulo trabajan juntos desde 2020.</p>
+        <p class="team-note">Karen y Paulo trabajan juntos desde 2020. Con BUILD sumaremos un asesor externo de backend (arquitectura, sincronización local-first y privacidad de datos).</p>
       </div>
     </section>
 

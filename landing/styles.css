@@ -1675,3 +1675,82 @@ table.cmp { border-collapse: collapse; width: 100%; min-width: 620px; font-size:
   line-height: 1.2;
   margin: 4px 0 14px;
 }
+
+/* ============================================================
+   Alineación con la postulación BUILD (v8.6) — nuevos bloques
+   ============================================================ */
+
+/* Utilidad accesible */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* 01 · Problema — fuente por card + nota PISA 2022 */
+.stat-src { font-size: .72rem; color: var(--ink-faint); margin: 10px 0 0; opacity: .85; }
+.stat-box.dark .stat-src { color: rgba(255,255,255,.55); }
+.problem-pisa-note { margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--line); font-size: .98rem; color: var(--ink-2); max-width: 74ch; }
+
+/* 03 · Tecnología — TRL + imagen de dispositivo */
+.tech-trl { margin: 12px 0 0; font-size: .92rem; color: var(--ink-dim); }
+.tech-trl strong { color: var(--amber-ink); }
+
+/* Video — dos embeds responsive */
+.video-embeds { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+.video-embeds .video-item { margin: 0; }
+.video-embeds .video-frame { margin: 0; max-width: none; }
+.video-embeds figcaption { margin-top: 12px; text-align: center; font-size: .85rem; font-weight: 700; letter-spacing: .04em; color: var(--ink-dim); }
+@media (max-width: 760px) { .video-embeds { grid-template-columns: 1fr; } }
+
+/* 04 · Caso Animakids — foto (reemplaza el video placeholder) */
+.case-photo { margin: 0; aspect-ratio: 16/9; border-radius: 26px; overflow: hidden; box-shadow: var(--shadow); }
+.case-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* 04 · Qué validaremos en BUILD */
+.build-kpis { margin-top: 64px; padding-top: 52px; border-top: 1px solid var(--line); }
+.build-kpis-head h3 { font-size: 1.4rem; margin: 6px 0 0; }
+.build-kpis-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 28px; }
+.kpi { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow-sm); }
+.kpi-ic { width: 46px; height: 46px; border-radius: 14px; background: var(--yellow-soft); color: var(--amber-ink); display: grid; place-items: center; font-size: 26px; margin-bottom: 14px; }
+.kpi p { margin: 0; font-size: .92rem; color: var(--ink-dim); line-height: 1.5; }
+.kpi p strong { color: var(--ink); }
+@media (max-width: 900px) { .build-kpis-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .build-kpis-grid { grid-template-columns: 1fr; } }
+
+/* 05 · Diferenciación — tabla ampliada + leyenda */
+.cmp-dif { min-width: 820px; }
+.cmp-dif th[scope="col"] small { display: block; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--ink-faint); font-size: .66rem; margin-top: 3px; }
+.cmp-dif td { text-align: center; }
+.cmp-dif th[scope="row"] { text-align: left; font-size: .9rem; text-transform: none; letter-spacing: 0; color: var(--ink); font-weight: 600; }
+.cmp-dif .part { color: var(--amber-ink); font-weight: 700; font-size: .82rem; }
+.cmp-legend { display: flex; gap: 18px; justify-content: flex-end; margin-top: 14px; font-size: .82rem; }
+.cmp-legend .ok { color: var(--green-ink); font-weight: 700; }
+.cmp-legend .no { color: #C2410C; font-weight: 700; }
+.cmp-legend .part { color: var(--amber-ink); font-weight: 700; }
+
+/* 06 · Modelo — 3 planes */
+.plans-3 { grid-template-columns: repeat(3, 1fr); max-width: 1040px; margin-left: auto; margin-right: auto; }
+.plan { display: flex; flex-direction: column; }
+.plan ul { list-style: none; padding-left: 0; margin-top: 14px; }
+.plan li { position: relative; padding-left: 24px; margin-bottom: 8px; }
+.plan li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--green-ink); font-weight: 800; }
+.plan.star li::before { color: var(--orange); }
+.plan-for { margin: auto 0 0; padding-top: 14px; font-size: .82rem; color: var(--ink-faint); font-style: italic; }
+.plans-note { max-width: 1040px; margin: 16px auto 0; display: flex; gap: 8px; align-items: flex-start; background: var(--green-soft); border: 1px solid #CFE8CB; color: var(--ink-2); font-size: .88rem; line-height: 1.5; padding: 12px 16px; border-radius: 14px; }
+.plans-note i { color: var(--green-ink); font-size: 1.1rem; flex-shrink: 0; }
+.plans-note strong { color: var(--ink); }
+@media (max-width: 900px) { .plans-3 { grid-template-columns: 1fr; } }
+
+/* 05 · Tooltips de la tabla de diferenciación */
+@media (min-width: 900px) { .cmp-dif-wrap { overflow: visible; } }
+.cmp-dif th[scope="row"] { position: relative; }
+.th-tip { background: none; border: 0; margin-left: 6px; padding: 0; cursor: help; color: var(--ink-faint); vertical-align: middle; line-height: 1; display: inline-flex; }
+.th-tip i { font-size: 1.02rem; }
+.th-tip:hover, .th-tip:focus-visible { color: var(--orange); }
+.th-tip:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
+.th-pop { position: absolute; left: 0; top: calc(100% + 8px); z-index: 30; width: max-content; max-width: 260px; background: var(--ink); color: #fff; font-size: .8rem; font-weight: 500; line-height: 1.45; text-transform: none; letter-spacing: 0; padding: 10px 13px; border-radius: 12px; box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .16s ease, transform .16s ease; pointer-events: none; }
+.th-pop::before { content: ""; position: absolute; bottom: 100%; left: 18px; border: 7px solid transparent; border-bottom-color: var(--ink); }
+.th-tip:hover .th-pop, .th-tip:focus .th-pop, .th-tip:focus-within .th-pop { opacity: 1; visibility: visible; transform: translateY(0); }
+@media (max-width: 899px) { .th-pop { position: fixed; left: 16px; right: 16px; bottom: 16px; top: auto; width: auto; max-width: none; } .th-pop::before { display: none; } }
+
+/* 06 · Tamaño de mercado */
+.market-size .card { display: flex; flex-direction: column; }
+.ms-tag { align-self: flex-start; font-size: .7rem; font-weight: 800; letter-spacing: .08em; padding: 4px 10px; border-radius: 999px; background: var(--navy); color: #fff; margin-bottom: 12px; }
+.ms-num { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; color: var(--ink); margin-bottom: 6px; }

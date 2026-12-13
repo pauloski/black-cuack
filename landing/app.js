@@ -38,12 +38,13 @@
   }
 
   // ---- Video: carga diferida del iframe (youtube-nocookie) al tocar ----
-  var video = document.getElementById('video-player');
-  if (video) {
+  // Fachada liviana: el iframe de YouTube solo se carga cuando el usuario reproduce.
+  var players = document.querySelectorAll('.video-frame[data-video-id]');
+  players.forEach(function (video) {
     video.addEventListener('click', function () {
       var id = video.getAttribute('data-video-id');
       if (!id || id === 'VIDEO_ID') {
-        console.info('[BlackQuack] Reemplaza data-video-id="VIDEO_ID" por el ID real de YouTube.');
+        console.info('[BlackQuack] Falta el ID real de YouTube en data-video-id.');
         return;
       }
       var iframe = document.createElement('iframe');
@@ -54,5 +55,5 @@
       video.innerHTML = '';
       video.appendChild(iframe);
     });
-  }
+  });
 })();
